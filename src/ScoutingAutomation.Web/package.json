@@ -3,7 +3,7 @@
   "private": true,
   "dependencies": {
     "@fontsource-variable/outfit": "^5.3.0",
-    "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
     "bootstrap": "^5.3.8",
     "bootstrap-icons": "^1.13.1",
     "emoji-picker-element": "^1.29.1",
